@@ -1,0 +1,9 @@
+title: Quakes Today
+url: https://quakes-today.app
+app_store_url: https://apps.apple.com/us/app/quakes-today/id1576133696
+support_email: support@quakes-today.app
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md

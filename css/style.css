@@ -1,0 +1,42 @@
+:root {
+    --start-color: rgb(53,46,194);
+    --end-color: black; 
+    /* rgb(92,219,236); */
+}
+
+body {
+    background-image: linear-gradient(top, var(--start-color) 0%, var(--end-color) 100%);
+    background-image: -moz-linear-gradient(center top, var(--start-color) 0%, var(--end-color) 100%);
+    background-image: -webkit-gradient(linear, left top, left bottom,
+        color-stop(0.000, var(--start-color)),color-stop(1.000, var(--end-color)));
+    height: 100vh;
+    margin: 0;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+p {
+    cursor: default;
+}
+
+.main {
+    min-height: 400px;
+}
+
+.dark-text {
+    color: black;
+}
+
+.log-entry {
+    padding-right: 1em;
+}
+
+.back-orange { background-color: orange; }
+.back-red { background-color: red; }
+.back-green { background-color: green; }
+.back-yellow { background-color: yellow; }
+.back-purple { background-color: purple; }
+.back-blue { background-color: blue; }
+.back-white { background-color: white; }
+.back-grey { background-color: grey; }
+.back-silver { background-color: silver; }
