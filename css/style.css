@@ -1,42 +1,243 @@
+/* Base */
+
 :root {
-    --start-color: rgb(53,46,194);
-    --end-color: black; 
-    /* rgb(92,219,236); */
+    --start-color: rgb(53, 46, 194);
+    --end-color: black;
+    --text-color: #f8f9fa;
+    --link-color: #6ea8fe;
+    --muted-color: rgba(248, 249, 250, 0.6);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
 }
 
 body {
-    background-image: linear-gradient(top, var(--start-color) 0%, var(--end-color) 100%);
-    background-image: -moz-linear-gradient(center top, var(--start-color) 0%, var(--end-color) 100%);
-    background-image: -webkit-gradient(linear, left top, left bottom,
-        color-stop(0.000, var(--start-color)),color-stop(1.000, var(--end-color)));
-    height: 100vh;
     margin: 0;
+    min-height: 100vh;
+    color: var(--text-color);
+    background-color: var(--end-color);
+    background-image: linear-gradient(to bottom, var(--start-color) 0%, var(--end-color) 100%);
     background-repeat: no-repeat;
     background-attachment: fixed;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
 }
 
 p {
+    margin: 0 0 1rem;
     cursor: default;
 }
 
-.main {
+h2 {
+    margin: 0 0 0.5rem;
+    font-size: 2rem;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+a {
+    color: var(--link-color);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+ul li {
+    margin: 0 0 0.25rem 0;
+}
+
+.lead {
+    font-size: 1.25rem;
+    font-weight: 300;
+}
+
+/* Page frame */
+
+.page {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 clamp(2rem, 6vw, 3rem);
+}
+
+main {
     min-height: 400px;
 }
 
-.dark-text {
-    color: black;
+/* Navigation */
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+    margin-bottom: 0.5rem;
 }
 
-.log-entry {
-    padding-right: 1em;
+.site-nav .brand {
+    color: #fff;
+    font-size: 1.25rem;
+    text-decoration: none;
 }
 
-.back-orange { background-color: orange; }
-.back-red { background-color: red; }
-.back-green { background-color: green; }
-.back-yellow { background-color: yellow; }
-.back-purple { background-color: purple; }
-.back-blue { background-color: blue; }
-.back-white { background-color: white; }
-.back-grey { background-color: grey; }
-.back-silver { background-color: silver; }
+.site-nav ul {
+    display: flex;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.site-nav ul a {
+    color: rgba(255, 255, 255, 0.55);
+    text-decoration: none;
+}
+
+.site-nav ul a:hover,
+.site-nav ul a[aria-current="page"] {
+    color: #fff;
+}
+
+/* Logo */
+
+.logo {
+    width: 66%;
+    margin: 0 auto 3rem;
+}
+
+.logo-wide {
+    width: 100%;
+    margin-bottom: 1rem;
+}
+
+/* Home page */
+
+.intro {
+    text-align: center;
+}
+
+.headline {
+    display: none;
+    margin: 0 0 3rem 0;
+    font-size: 2.5rem;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.get-it {
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+.intro-text > a img {
+    margin: 0 auto;
+}
+
+.screenshot {
+    max-width: 320px;
+    margin: 3rem auto;
+}
+
+.intro-image .screenshot {
+    max-width: 100%;
+    margin: 0;
+}
+
+.wide-only {
+    display: none;
+}
+
+/* Privacy and support pages */
+
+.text-page {
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+.text-page .lead {
+    margin-top: 1.5rem;
+}
+
+/* Footer */
+
+footer {
+    margin-top: 1rem;
+    padding-bottom: 1rem;
+    font-size: 0.875rem;
+    text-align: center;
+}
+
+/* Tablet and up */
+
+@media (min-width: 768px) {
+    .logo {
+        width: 58%;
+    }
+
+    .logo-wide {
+        width: 83%;
+    }
+
+    .intro {
+        display: grid;
+        grid-template-columns: 7fr 4fr;
+        column-gap: 8.333%;
+        align-items: start;
+        margin: 1rem 0;
+        text-align: start;
+    }
+
+    .intro-text > a img {
+        margin: 0;
+    }
+
+    .narrow-only {
+        display: none;
+    }
+
+    .wide-only {
+        display: block;
+    }
+}
+
+/* Desktop and up */
+
+@media (min-width: 992px) {
+    .logo {
+        width: 50%;
+    }
+
+    .logo-wide {
+        width: 66%;
+    }
+
+    .headline {
+        display: block;
+    }
+}
+
+/* Large desktop */
+
+@media (min-width: 1200px) {
+    .logo {
+        width: 42%;
+    }
+
+    .logo-wide {
+        width: 50%;
+    }
+
+    .intro {
+        margin: 3rem 0;
+    }
+
+    .intro-text {
+        margin-top: 3rem;
+    }
+}

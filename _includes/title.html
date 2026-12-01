@@ -1,6 +1,6 @@
-<div class="row justify-content-center">
-    <div class="{{ page.title_size | default: 'col-8 col-md-7 col-lg-6 col-xl-5 mb-5' }}">
-        <img class="img-fluid d-none d-md-block" src="/images/quakes-today-logo-row.png" alt="Quakes Today logo">
-        <img class="img-fluid d-block d-md-none" src="/images/quakes-today-logo-col.png" alt="Quakes Today logo">
-    </div>
+<div class="logo{% if page.wide_logo %} logo-wide{% endif %}">
+    <picture>
+        <source media="(min-width: 768px)" srcset="/images/quakes-today-logo-row.png">
+        <img src="/images/quakes-today-logo-col.png" alt="Quakes Today logo">
+    </picture>
 </div>

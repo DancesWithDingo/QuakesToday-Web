@@ -1,52 +1,48 @@
 ---
 layout: default
 title: Quakes Today
-title_size: col-12 col-md-10 col-lg-8 col-xl-6 mb-3
-additional_footer: App Store, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries.
+wide_logo: true
+additional_footer: App Store, iPhone, iPad and Mac are trademarks of Apple Inc., registered in the U.S. and other countries.
 ---
-<div class="container">
-    <div class="row mb-0 mb-lg-3 my-xl-5">
-        <div class="col-md-6 my-0 my-md-3 my-xl-5 text-center text-md-start">
-            <p class="d-none d-lg-block h1 text-center mb-5">Meet Quakes Today!</p>
-            <p class="lead">
-                Quakes Today gives you a quick, easy to read summary of the last 24 hours of earthquake activity around the globe.
-            </p>
+<div class="intro">
+    <div class="intro-text">
+        <p class="headline">Meet Quakes Today!</p>
+        <p class="lead">
+            Quakes Today is a free app for iPhone, iPad and Mac that gives you a quick, easy-to-read summary of the last 24 hours of earthquake activity around the globe.
+        </p>
 
-            <p>
-                You can filter and sort quakes by place, magnitude, event time, location and distance away from you.
-                Tap on any quake in the list for details and an interactive map.
-                Visualize earthquake swarms in real time and jump from one event to another quickly and easily.
-            </p>
+        <ul class="features">
+            <li>
+                <strong>Earthquake Clusters</strong>: reports three or more nearby events as clusters, making it easy to spot swarms and aftershock sequences.
+            </li>
+            <li>
+                <strong>Activity Rating</strong>: quantifies the worldwide level of earthquake activity over the last 24 hours, indicating whether the planet is having a quiet or busy day.
+            </li>
+            <li>
+                <strong>Quakes of Interest</strong>: save the locations you care about, each with its own magnitude threshold and radius. Events matching your criteria are reported as Quakes of Interest.
+            </li>
+            <li>
+                <strong>Notifications</strong>: get notified when new Quakes of Interest are reported.
+            </li>
+            <li>
+                <strong>Time Machine</strong>: animate earthquake activity over the past 24 hours. Watch the quakes appear in the order they happened and see how the day played out.
+            </li>
+            <li>
+                <strong>Teleporter</strong>: change your location and save your favorites.
+            </li>
+        </ul>
 
-            <p>
-                New <b>Teleport Mode</b> allows you to customize your location to any point on the globe. You can save your favorite teleport locations to check in on activity near your family and friends.
-            </p>
+        <img class="screenshot narrow-only" src="/images/quakes-today-dashboard.png" alt="Quakes Today Dashboard">
+    
+        <p class="get-it">Get Quakes Today!</p>
+        <p>Download it for free on the <a href="{{ site.app_store_url }}">App Store for iPhone, iPad and Mac</a>.</p>
 
-            <img class="img-fluid d-block d-md-none my-5"
-                 src="/images/quakes-today-dashboard.png"
-                 alt="Quakes Today Dashboard">
+        <a href="{{ site.app_store_url }}">
+            <img src="/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg" alt="Download on the App Store badge">
+        </a>
+    </div>
 
-            <p>
-                Quakes Today is the perfect app for those living in quake country, as well as anyone interested in seismology.
-                Think you felt an earthquake? Pull up Quakes Today and have a look.
-                Data is refreshed every minute, keeping you up to date around the clock.
-            </p>
-            <p>
-                Get it on the <a href="{{ site.app_store_url }}">App Store for iPhone, iPad &amp; macOS.</a>
-            </p>
-
-            <p class="text-center text-md-start h4">Get Quakes Today!</p>
-            <div>
-                <a href="{{ site.app_store_url }}">
-                    <img src="/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg" alt="Download on the App Store badge">
-                </a>
-            </div>
-        </div>
-
-        <div class="col-md-6 d-none d-md-block">
-            <img class="img-fluid"
-                 src="/images/quakes-today-dashboard.png"
-                 alt="Quakes Today Dashboard">
-        </div>
+    <div class="intro-image wide-only">
+        <img class="screenshot" src="/images/quakes-today-dashboard.png" alt="Quakes Today Dashboard">
     </div>
 </div>
